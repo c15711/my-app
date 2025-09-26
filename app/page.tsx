@@ -1,5 +1,4 @@
-import {Header,Names} from "@/comboands.tsx/header";
-import test from "node:test"
+import { Header, Names } from "@/comboands.tsx/header";
 
  function Home() {
 
@@ -7,10 +6,10 @@ import test from "node:test"
 
   return (
     <>
-    <div className="ww">
+    <div>
     <p>sta app</p>
     </div>
-   {tOrF && <Header test="i am huss" />}
+   {tOrF && <Header test="meaoo" />}
    <Names />
     </>
   )}
